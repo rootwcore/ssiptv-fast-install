@@ -15,8 +15,6 @@ The source code is not included or distributed.
 
 ## 📸 Screenshot
 
-Add your screenshot to the same directory as this README file:
-
 ```text
 ssiptv-fast-install-home.png
 ```
